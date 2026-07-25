@@ -1,0 +1,94 @@
+---
+title: "Nilanjana"
+description: "A creative journal by Nilanjana."
+image: "assets/og.png"
+image-alt: "Nilanjana — Student, Artist, Overthinker. A creative journal."
+page-layout: full
+body-classes: home-page
+listing:
+  - id: featured-posts
+    contents: entries
+    include:
+      featured: true
+    sort: "date desc"
+    max-items: 4
+    type: grid
+    grid-columns: 2
+    grid-item-border: false
+    grid-item-align: left
+    image-height: 340px
+    sort-ui: false
+    filter-ui: false
+  - id: recent-posts
+    contents: entries
+    sort: "date desc"
+    max-items: 5
+    type: default
+    image-align: left
+    image-height: 150px
+    sort-ui: false
+    filter-ui: false
+---
+
+::: {.journal-hero}
+<p class="issue-line">The journal · Notes on making and noticing</p>
+
+# Some things are made.  
+*Some are simply noticed.*
+
+<p class="hero-deck">A living journal of photographs, art, prose, poetry, recipes, and everything still becoming. A place for the finished piece, the half-formed thought, and the story behind both.</p>
+:::
+
+::: {.home-section}
+## Featured
+
+<p class="section-note">The newest four entries marked as featured.</p>
+
+:::{#featured-posts}
+:::
+:::
+
+::: {.home-section}
+## Recently published
+
+:::{#recent-posts}
+:::
+
+[Visit the complete journal →](journal.qmd){.more-link}
+:::
+
+::: {.forms-section}
+## Explore by form
+
+::: {.form-links}
+[**01 — Photography**  
+Light, place, and the small evidence of having noticed.](photography.qmd)
+
+[**02 — Art**  
+Paint, paper, and experiments that refuse to stay in the margins.](art.qmd)
+
+[**03 — Prose**  
+Essays, fragments, observations, and stories.](prose.qmd)
+
+[**04 — Poetry**  
+A quieter room for lines and their silences.](poetry.qmd)
+
+[**05 — Recipe**  
+Things cooked, remembered, adjusted, and shared.](recipes.qmd)
+
+[**06 — Other**  
+Everything that has not found its proper shelf yet.](other.qmd)
+:::
+:::
+
+::: {.about-strip}
+<p class="issue-line">A note from the margins</p>
+
+## Hello, I’m Nilanjana.
+
+A student, artist, and practiced overthinker collecting the things I make and
+the moments I nearly miss. Photographs sit beside poems, and recipes remember
+the people who taught them.
+
+[More about me →](about.qmd){.more-link}
+:::

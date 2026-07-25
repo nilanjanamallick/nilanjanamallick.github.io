@@ -1,0 +1,16 @@
+---
+title: "Prose"
+description: "Essays, fragments, observations, and stories."
+image: "assets/og.png"
+image-alt: "Nilanjana — Student, Artist, Overthinker. A creative journal."
+listing:
+  contents: entries
+  include:
+    type: prose
+  sort: "date desc"
+  type: default
+  sort-ui: false
+  filter-ui: false
+---
+
+Essays, fragments, observations, and stories.

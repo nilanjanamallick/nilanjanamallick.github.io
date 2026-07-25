@@ -1,0 +1,19 @@
+---
+title: "Photography"
+description: "Light, place, and the small evidence of having noticed."
+image: "assets/og.png"
+image-alt: "Nilanjana — Student, Artist, Overthinker. A creative journal."
+listing:
+  contents: entries
+  include:
+    type: photography
+  sort: "date desc"
+  type: grid
+  grid-columns: 2
+  grid-item-border: false
+  image-height: 360px
+  sort-ui: false
+  filter-ui: false
+---
+
+Light, place, and the small evidence of having noticed.

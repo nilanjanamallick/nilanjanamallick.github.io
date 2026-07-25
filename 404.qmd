@@ -1,0 +1,20 @@
+---
+title: "Page not found"
+description: "This page could not be found."
+image: "assets/og.png"
+image-alt: "Nilanjana — Student, Artist, Overthinker. A creative journal."
+page-layout: full
+body-classes: not-found-page
+---
+
+::: {.not-found}
+<p class="issue-line">404 · A missing page</p>
+
+# This thought  
+*wandered elsewhere.*
+
+The page may have moved, changed its name, or never made it out of the
+notebook.
+
+[Return home](index.qmd){.button-link} [Browse the journal](journal.qmd)
+:::

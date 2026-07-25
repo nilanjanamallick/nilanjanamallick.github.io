@@ -1,0 +1,16 @@
+---
+title: "Other"
+description: "Everything that has not found its proper shelf yet."
+image: "assets/og.png"
+image-alt: "Nilanjana — Student, Artist, Overthinker. A creative journal."
+listing:
+  contents: entries
+  include:
+    type: other
+  sort: "date desc"
+  type: default
+  sort-ui: false
+  filter-ui: false
+---
+
+Everything that has not found its proper shelf yet.

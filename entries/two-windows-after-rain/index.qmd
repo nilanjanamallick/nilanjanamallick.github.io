@@ -1,0 +1,37 @@
+---
+title: "Two Windows After Rain"
+description: "A gouache study about looking out, looking in, and the weather held between them."
+date: 2026-05-29
+type: art
+categories: [monsoon, windows, memory]
+image: cover.png
+image-alt: "Abstract gouache painting in terracotta, indigo, cream, and green with two rain-marked windows."
+featured: true
+draft: false
+body-classes: entry-art
+---
+
+![Abstract gouache painting in terracotta, indigo, cream, and green with two rain-marked windows.](cover.png){.entry-cover .artwork}
+
+::: {.entry-facts}
+**Medium**  
+Gouache and dry pastel on handmade paper
+
+**Dimensions**  
+29.7 × 42 cm
+
+**Year**  
+2026
+:::
+
+This began as one window and became two.
+
+The first was the window I could see: dark frame, rain clinging to the glass,
+the blurred green beyond it. The second arrived while I was painting. It had no
+particular view. It felt more like the memory of a room—an opening made from
+terracotta and blue.
+
+I left the pencil lines where they changed their mind. They are part of the
+weather of the piece.
+
+*This is fictional sample content created to demonstrate the site.*

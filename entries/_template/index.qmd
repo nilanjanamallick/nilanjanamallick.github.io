@@ -1,0 +1,18 @@
+---
+title: "Entry title"
+description: "A concise description for archive pages and social previews."
+date: 2026-07-25
+type: photography
+categories:
+  - example
+# image: cover.jpg
+# image-alt: "A factual description of what is visible."
+featured: false
+draft: true
+body-classes: entry-photography
+---
+
+Write the entry here.
+
+Delete unused optional fields and keep `draft: true` until the entry is ready
+to publish.

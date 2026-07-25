@@ -1,0 +1,19 @@
+---
+title: "Art"
+description: "Paint, paper, and experiments that refuse to stay in the margins."
+image: "assets/og.png"
+image-alt: "Nilanjana — Student, Artist, Overthinker. A creative journal."
+listing:
+  contents: entries
+  include:
+    type: art
+  sort: "date desc"
+  type: grid
+  grid-columns: 2
+  grid-item-border: false
+  image-height: 460px
+  sort-ui: false
+  filter-ui: false
+---
+
+Paint, paper, and experiments that refuse to stay in the margins.

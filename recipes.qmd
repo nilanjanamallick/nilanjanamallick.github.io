@@ -1,0 +1,19 @@
+---
+title: "Recipes"
+description: "Things cooked, remembered, adjusted, and shared."
+image: "assets/og.png"
+image-alt: "Nilanjana — Student, Artist, Overthinker. A creative journal."
+listing:
+  contents: entries
+  include:
+    type: recipe
+  sort: "date desc"
+  type: grid
+  grid-columns: 2
+  grid-item-border: false
+  image-height: 340px
+  sort-ui: false
+  filter-ui: false
+---
+
+Things cooked, remembered, adjusted, and shared.

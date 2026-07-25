@@ -1,0 +1,22 @@
+---
+title: "Journal"
+description: "Every published entry, together in one chronology."
+image: "assets/og.png"
+image-alt: "Nilanjana — Student, Artist, Overthinker. A creative journal."
+listing:
+  contents: entries
+  sort: "date desc"
+  type: default
+  categories: numbered
+  feed:
+    type: partial
+    title: "Nilanjana’s Journal"
+    description: "Photographs, art, prose, poetry, recipes, and other creative work."
+  image-align: left
+  image-height: 220px
+  sort-ui: false
+  filter-ui: [title, description, categories]
+---
+
+Every photograph, painting, poem, story, recipe, and passing thought—in the
+order it arrived.

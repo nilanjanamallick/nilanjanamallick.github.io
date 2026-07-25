@@ -1,0 +1,40 @@
+---
+title: "About"
+description: "About Nilanjana, the person behind this creative journal."
+image: "assets/og.png"
+image-alt: "Nilanjana — Student, Artist, Overthinker. A creative journal."
+page-layout: article
+---
+
+::: {.about-intro}
+# I’m Nilanjana.  
+*I notice, make, and overthink.*
+:::
+
+::: {.about-layout}
+::: {.portrait-placeholder aria-label="A placeholder for Nilanjana’s portrait"}
+Portrait  
+to come
+:::
+
+::: {.about-copy}
+> This page is waiting for Nilanjana’s own words. Until then, this fictional
+> introduction demonstrates how the finished page will feel.
+
+I am a student who keeps finding reasons to make things: sometimes with a
+camera, sometimes with paint, sometimes with a sentence that will not leave me
+alone. I like work that holds onto evidence of the hand—the uneven edge, the
+changed mind, the ingredient measured by instinct.
+
+This journal is less a portfolio than a record of attention. It lets unlike
+things sit beside one another and trusts that, over time, they will reveal the
+same person looking through them.
+
+## Elsewhere
+
+Social links and contact details can be added in `_quarto.yml` when they are
+ready. For now, the journal itself is the best place to begin.
+
+[Visit the journal →](journal.qmd){.more-link}
+:::
+:::

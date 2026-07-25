@@ -1,0 +1,16 @@
+---
+title: "Poetry"
+description: "A quieter room for lines and their silences."
+image: "assets/og.png"
+image-alt: "Nilanjana — Student, Artist, Overthinker. A creative journal."
+listing:
+  contents: entries
+  include:
+    type: poetry
+  sort: "date desc"
+  type: default
+  sort-ui: false
+  filter-ui: false
+---
+
+A quieter room for lines and their silences.

@@ -1,0 +1,63 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "entries/**/*.qmd"
+  resources:
+    - assets/
+
+website:
+  title: "Nilanjana"
+  site-url: "https://nilanjanamallick.github.io"
+  description: "A living journal of photographs, art, prose, poetry, recipes, and everything still becoming."
+  image: "assets/og.png"
+  image-alt: "Nilanjana — Student, Artist, Overthinker. A creative journal."
+  open-graph: true
+  twitter-card: true
+  draft-mode: gone
+  search: false
+  navbar:
+    title: "Nilanjana"
+    collapse: true
+    collapse-below: lg
+    toggle-position: right
+    right:
+      - text: "Journal"
+        href: journal.qmd
+      - text: "Photography"
+        href: photography.qmd
+      - text: "Art"
+        href: art.qmd
+      - text: "Writing"
+        menu:
+          - text: "Prose"
+            href: prose.qmd
+          - text: "Poetry"
+            href: poetry.qmd
+      - text: "Recipes"
+        href: recipes.qmd
+      - text: "About"
+        href: about.qmd
+  page-footer:
+    left: "© 2026 Nilanjana · Student, Artist, Overthinker…"
+    right:
+      - text: "Journal"
+        href: journal.qmd
+      - text: "RSS"
+        href: journal.xml
+
+format:
+  html:
+    theme: litera
+    css: styles.css
+    toc: false
+    smooth-scroll: true
+    lang: en
+    link-external-newwindow: true
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.bunny.net">
+        <link href="https://fonts.bunny.net/css?family=dm-sans:400,500,600|newsreader:400,400i,500,600" rel="stylesheet">
+
+date-format: "MMMM D, YYYY"

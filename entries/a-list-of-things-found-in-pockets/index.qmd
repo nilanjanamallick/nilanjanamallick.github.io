@@ -1,0 +1,22 @@
+---
+title: "A List of Things Found in Pockets"
+description: "Receipts, seed pods, a blue thread, and other accidental archives."
+date: 2026-02-14
+type: other
+categories: [collections, everyday, memory]
+featured: false
+draft: false
+body-classes: entry-other
+---
+
+- A bus ticket softened at every fold
+- Three mustard seeds
+- A note that says only “remember the red door”
+- The cap of a pen I no longer own
+- A blue thread caught from somebody else’s sleeve
+- One smooth stone, too deliberate to throw away
+
+Pockets are unreliable archivists. They keep no dates, confuse the important
+with the incidental, and return everything at laundry time.
+
+*This is fictional sample content created to demonstrate the site.*
