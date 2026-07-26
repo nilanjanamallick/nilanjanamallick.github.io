@@ -1,0 +1,50 @@
+[
+  {
+    "listing": "/recipes.html",
+    "items": []
+  },
+  {
+    "listing": "/poetry.html",
+    "items": [
+      "/entries/if-we/index.html",
+      "/entries/what-time-leaves-beneath-the-skin/index.html"
+    ]
+  },
+  {
+    "listing": "/other.html",
+    "items": []
+  },
+  {
+    "listing": "/index.html",
+    "items": [
+      "/entries/colour-against-a-grey-sea/index.html",
+      "/entries/if-we/index.html",
+      "/entries/tea-at-the-edge-of-the-snowline/index.html",
+      "/entries/what-time-leaves-beneath-the-skin/index.html"
+    ]
+  },
+  {
+    "listing": "/art.html",
+    "items": []
+  },
+  {
+    "listing": "/journal.html",
+    "items": [
+      "/entries/colour-against-a-grey-sea/index.html",
+      "/entries/if-we/index.html",
+      "/entries/tea-at-the-edge-of-the-snowline/index.html",
+      "/entries/what-time-leaves-beneath-the-skin/index.html"
+    ]
+  },
+  {
+    "listing": "/photography.html",
+    "items": [
+      "/entries/colour-against-a-grey-sea/index.html",
+      "/entries/tea-at-the-edge-of-the-snowline/index.html"
+    ]
+  },
+  {
+    "listing": "/prose.html",
+    "items": []
+  }
+]

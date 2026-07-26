@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Nilanjana’s Journal</title>
+<link>https://nilanjanamallick.github.io/journal.html</link>
+<atom:link href="https://nilanjanamallick.github.io/journal.xml" rel="self" type="application/rss+xml"/>
+<description>Photographs, art, prose, poetry, recipes, and other creative work.</description>
+<image>
+<url>https://nilanjanamallick.github.io/assets/og.png</url>
+<title>Nilanjana’s Journal</title>
+<link>https://nilanjanamallick.github.io/journal.html</link>
+<height>76</height>
+<width>144</width>
+</image>
+<generator>quarto-1.9.37</generator>
+<lastBuildDate>Sat, 25 Jul 2026 05:00:00 GMT</lastBuildDate>
+<item>
+  <title>Colour Against a Grey Sea</title>
+  <dc:creator>Nilanjana </dc:creator>
+  <link>https://nilanjanamallick.github.io/entries/colour-against-a-grey-sea/</link>
+  <description><![CDATA[ A beach hawker’s bright bundles of street food meet a rain-heavy sky and restless sea. ]]></description>
+  <category>beach</category>
+  <category>street food</category>
+  <category>monsoon</category>
+  <category>travel</category>
+  <guid>https://nilanjanamallick.github.io/entries/colour-against-a-grey-sea/</guid>
+  <pubDate>Sat, 25 Jul 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://nilanjanamallick.github.io/entries/colour-against-a-grey-sea/hawker-digha-beach.jpeg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>If We</title>
+  <dc:creator>Nilanjana </dc:creator>
+  <link>https://nilanjanamallick.github.io/entries/if-we/</link>
+  <description><![CDATA[ A poem for what remains when two people drift apart: freedom, memory, and the possibility of finding one another again. ]]></description>
+  <category>parting</category>
+  <category>memory</category>
+  <category>hope</category>
+  <category>return</category>
+  <guid>https://nilanjanamallick.github.io/entries/if-we/</guid>
+  <pubDate>Sat, 25 Jul 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://nilanjanamallick.github.io/entries/if-we/bird-in-flight.png" medium="image" type="image/png" height="140" width="144"/>
+</item>
+<item>
+  <title>Tea at the Edge of the Snowline</title>
+  <dc:creator>Nilanjana </dc:creator>
+  <link>https://nilanjanamallick.github.io/entries/tea-at-the-edge-of-the-snowline/</link>
+  <description><![CDATA[ A warm cup held between the rush of a Kashmiri river and the stillness of snow-covered peaks. ]]></description>
+  <category>kashmir</category>
+  <category>mountains</category>
+  <category>river</category>
+  <category>tea</category>
+  <category>travel</category>
+  <guid>https://nilanjanamallick.github.io/entries/tea-at-the-edge-of-the-snowline/</guid>
+  <pubDate>Sat, 25 Jul 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://nilanjanamallick.github.io/entries/tea-at-the-edge-of-the-snowline/kashmir-river-tea.jpeg" medium="image" type="image/jpeg"/>
+</item>
+<item>
+  <title>What Time Leaves Beneath the Skin</title>
+  <dc:creator>Nilanjana </dc:creator>
+  <link>https://nilanjanamallick.github.io/entries/what-time-leaves-beneath-the-skin/</link>
+  <description><![CDATA[ A poem about the scars time conceals, the grief that remains, and the self that learns to carry it. ]]></description>
+  <category>time</category>
+  <category>grief</category>
+  <category>healing</category>
+  <category>resilience</category>
+  <guid>https://nilanjanamallick.github.io/entries/what-time-leaves-beneath-the-skin/</guid>
+  <pubDate>Sat, 25 Jul 2026 05:00:00 GMT</pubDate>
+  <media:content url="https://nilanjanamallick.github.io/entries/what-time-leaves-beneath-the-skin/beneath-the-skin.png" medium="image" type="image/png" height="36" width="144"/>
+</item>
+</channel>
+</rss>
