@@ -18,5 +18,3 @@ listing:
   filter-ui: [title, description, categories]
 ---
 
-Every photograph, painting, poem, story, recipe, and passing thought—in the
-order it arrived.

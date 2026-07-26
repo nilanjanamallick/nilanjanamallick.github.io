@@ -1,6 +1,6 @@
 ---
 title: "Art"
-description: "Paint, paper, and experiments that refuse to stay in the margins."
+description: "Experiments that refuse to stay in the margins."
 image: "assets/og.png"
 image-alt: "Nilanjana — Student, Artist, Overthinker. A creative journal."
 listing:
@@ -16,4 +16,3 @@ listing:
   filter-ui: false
 ---
 
-Paint, paper, and experiments that refuse to stay in the margins.

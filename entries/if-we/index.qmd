@@ -1,0 +1,33 @@
+---
+title: "If We"
+description: "A poem for what remains when two people drift apart: freedom, memory, and the possibility of finding one another again."
+date: 2026-07-25
+type: poetry
+categories: [parting, memory, hope, return]
+image: bird-in-flight.png
+image-alt: "A dark bird flies with its wings spread against a softly clouded grey sky."
+featured: true
+draft: false
+body-classes: entry-poetry
+---
+
+![](bird-in-flight.png){.entry-art fig-alt="A dark bird flies with its wings spread against a softly clouded grey sky."}
+
+::: {.poem}
+| If we forget each other one day,
+| If we drift apart along the way,
+| May we move forward, calm and free,
+| With new dreams whispering through the breeze.
+|
+| If we were something, even for a while,
+| We’ll find each other through life’s miles—
+| In the moments we no longer hold,
+| In paths we never wished to unfold.
+|
+| If we were true, even for a breath,
+| We’ll find our way through time and depth—
+| Back to each other, after the storms,
+| Or perhaps through them, in their fiercest forms.
+:::
+
+*— Nilanjana ♥*

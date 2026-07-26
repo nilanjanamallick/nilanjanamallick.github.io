@@ -1,5 +1,5 @@
 ---
-title: "Nilanjana"
+title: "Nilanjana's Journal"
 description: "A creative journal by Nilanjana."
 image: "assets/og.png"
 image-alt: "Nilanjana — Student, Artist, Overthinker. A creative journal."
@@ -22,7 +22,7 @@ listing:
   - id: recent-posts
     contents: entries
     sort: "date desc"
-    max-items: 5
+    max-items: 4
     type: default
     image-align: left
     image-height: 150px
@@ -31,21 +31,22 @@ listing:
 ---
 
 ::: {.journal-hero}
-<p class="issue-line">The journal · Notes on making and noticing</p>
+<p class="issue-line">Student, Artist, Overthinker...</p>
 
-# Some things are made.  
-*Some are simply noticed.*
+*Some things are made. Some are simply noticed.*
 
-<p class="hero-deck">A living journal of photographs, art, prose, poetry, recipes, and everything still becoming. A place for the finished piece, the half-formed thought, and the story behind both.</p>
+<p class="hero-deck">My living journal of photos, art, poetry, and everything still becoming. A place for the finished piece, the half-formed thought, and the story behind both.</p>
 :::
 
 ::: {.home-section}
 ## Featured
 
-<p class="section-note">The newest four entries marked as featured.</p>
+<!-- <p class="section-note">The newest four entries marked as featured.</p> -->
 
 :::{#featured-posts}
 :::
+
+[Visit my complete journal →](journal.qmd){.more-link}
 :::
 
 ::: {.home-section}
@@ -54,31 +55,7 @@ listing:
 :::{#recent-posts}
 :::
 
-[Visit the complete journal →](journal.qmd){.more-link}
-:::
-
-::: {.forms-section}
-## Explore by form
-
-::: {.form-links}
-[**01 — Photography**  
-Light, place, and the small evidence of having noticed.](photography.qmd)
-
-[**02 — Art**  
-Paint, paper, and experiments that refuse to stay in the margins.](art.qmd)
-
-[**03 — Prose**  
-Essays, fragments, observations, and stories.](prose.qmd)
-
-[**04 — Poetry**  
-A quieter room for lines and their silences.](poetry.qmd)
-
-[**05 — Recipe**  
-Things cooked, remembered, adjusted, and shared.](recipes.qmd)
-
-[**06 — Other**  
-Everything that has not found its proper shelf yet.](other.qmd)
-:::
+[Visit my complete journal →](journal.qmd){.more-link}
 :::
 
 ::: {.about-strip}
@@ -86,9 +63,7 @@ Everything that has not found its proper shelf yet.](other.qmd)
 
 ## Hello, I’m Nilanjana.
 
-A student, artist, and practiced overthinker collecting the things I make and
-the moments I nearly miss. Photographs sit beside poems, and recipes remember
-the people who taught them.
+A student, artist, and practiced overthinker collecting the things I make and the moments I nearly miss. Photographs sit beside poems, and recipes remember the people who taught them.
 
 [More about me →](about.qmd){.more-link}
 :::

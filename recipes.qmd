@@ -15,5 +15,3 @@ listing:
   sort-ui: false
   filter-ui: false
 ---
-
-Things cooked, remembered, adjusted, and shared.

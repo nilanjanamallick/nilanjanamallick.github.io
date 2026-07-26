@@ -3,5 +3,7 @@
 /.quarto-cache/
 /.DS_Store
 *.log
+/docs/
+/README.md
 
 **/*.quarto_ipynb

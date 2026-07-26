@@ -13,4 +13,3 @@ listing:
   filter-ui: false
 ---
 
-A quieter room for lines and their silences.

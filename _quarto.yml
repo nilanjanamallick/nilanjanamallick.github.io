@@ -10,7 +10,7 @@ project:
 website:
   title: "Nilanjana"
   site-url: "https://nilanjanamallick.github.io"
-  description: "A living journal of photographs, art, prose, poetry, recipes, and everything still becoming."
+  description: "My living journal of photographs, art, prose, poetry, recipes, and everything still becoming."
   image: "assets/og.png"
   image-alt: "Nilanjana — Student, Artist, Overthinker. A creative journal."
   open-graph: true
@@ -19,28 +19,31 @@ website:
   search: false
   navbar:
     title: "Nilanjana"
+    logo: "assets/nilanjana-avatar.png"
+    logo-alt: "Portrait of Nilanjana"
     collapse: true
     collapse-below: lg
     toggle-position: right
     right:
-      - text: "Journal"
+      - text: "Full Journal"
         href: journal.qmd
       - text: "Photography"
         href: photography.qmd
-      - text: "Art"
-        href: art.qmd
-      - text: "Writing"
-        menu:
-          - text: "Prose"
-            href: prose.qmd
-          - text: "Poetry"
-            href: poetry.qmd
-      - text: "Recipes"
-        href: recipes.qmd
+      # - text: "Art"
+      #   href: art.qmd
+      - text: "Poetry"
+        href: poetry.qmd
+        # menu:
+        #   - text: "Prose"
+        #     href: prose.qmd
+        #   - text: "Poetry"
+        #     href: poetry.qmd
+      # - text: "Recipes"
+      #   href: recipes.qmd
       - text: "About"
         href: about.qmd
   page-footer:
-    left: "© 2026 Nilanjana · Student, Artist, Overthinker…"
+    left: "© 2026 Nilanjana Mallick"
     right:
       - text: "Journal"
         href: journal.qmd
@@ -60,4 +63,4 @@ format:
         <link rel="preconnect" href="https://fonts.bunny.net">
         <link href="https://fonts.bunny.net/css?family=dm-sans:400,500,600|newsreader:400,400i,500,600" rel="stylesheet">
 
-date-format: "MMMM D, YYYY"
+date-format: "D MMMM YYYY"

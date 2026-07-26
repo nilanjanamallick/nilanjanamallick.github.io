@@ -13,4 +13,3 @@ listing:
   filter-ui: false
 ---
 
-Everything that has not found its proper shelf yet.

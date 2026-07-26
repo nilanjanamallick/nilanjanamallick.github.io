@@ -1,0 +1,28 @@
+---
+title: "Colour Against a Grey Sea"
+description: "A beach hawker’s bright bundles of street food meet a rain-heavy sky and restless sea."
+date: 2026-07-25
+type: photography
+categories: [beach, street food, monsoon, travel]
+image: hawker-digha-beach.jpeg
+image-alt: "Bags of white, yellow, orange, and multicoloured fried snacks hang from a beach hawker’s carrying frame beside the grey sea."
+featured: true
+draft: false
+body-classes: entry-photography
+---
+
+![A hawker’s bright cargo waits at the edge of the grey, rain-heavy sea.](hawker-digha-beach.jpeg){.entry-cover}
+
+The shore was grey; the hawker’s basket was not. 
+
+> Performing more than living  
+> makes you a performer.  
+> Living more than impressing  
+> makes you calmer.
+>
+> Loving more than living  
+> makes you suffer.  
+> Living more than anything  
+> makes you rare.
+>
+> — Nilanjana

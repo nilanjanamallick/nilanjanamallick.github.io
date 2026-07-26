@@ -16,4 +16,3 @@ listing:
   filter-ui: false
 ---
 
-Light, place, and the small evidence of having noticed.

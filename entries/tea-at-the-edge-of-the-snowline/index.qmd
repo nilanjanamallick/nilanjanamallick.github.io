@@ -1,0 +1,14 @@
+---
+title: "Tea at the Edge of the Snowline"
+description: "A warm cup held between the rush of a Kashmiri river and the stillness of snow-covered peaks."
+date: 2026-07-25
+type: photography
+categories: [kashmir, mountains, river, tea, travel]
+image: kashmir-river-tea.jpeg
+image-alt: "A photograph of a hand holding a cup of tea beside a mountain stream with snow-covered peaks."
+featured: true
+draft: false
+body-classes: entry-photography
+---
+
+![Between the river’s rush and the snowline, a small cup of tea held the morning still.](kashmir-river-tea.jpeg){.entry-cover}

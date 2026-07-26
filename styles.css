@@ -117,7 +117,21 @@ img {
   letter-spacing: -0.03em;
 }
 
-.navbar-brand::after {
+.navbar-brand-logo {
+  margin-right: 0.7rem;
+}
+
+.navbar-logo {
+  width: 2.8rem;
+  height: 2.8rem;
+  max-height: none;
+  padding: 0;
+  object-fit: cover;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+}
+
+/* .navbar-brand::after {
   margin-left: 0.85rem;
   color: var(--ink-soft);
   content: "Student, Artist, Overthinker…";
@@ -125,7 +139,7 @@ img {
   font-style: italic;
   font-weight: 400;
   letter-spacing: 0;
-}
+} */
 
 .navbar-nav {
   gap: 0.35rem;
@@ -159,8 +173,8 @@ main.content {
   width: min(var(--reading), calc(100% - 2rem));
   max-width: none;
   margin-inline: auto;
-  padding-top: var(--space-6);
-  padding-bottom: var(--space-7);
+  padding-top: var(--space-3);
+  padding-bottom: var(--space-3);
 }
 
 .page-layout-full main.content {
@@ -199,7 +213,7 @@ main.content {
 }
 
 .journal-hero {
-  padding: var(--space-7) 0;
+  padding: var(--space-3) 0 var(--space-3);
 }
 
 .journal-hero h1 {
@@ -215,9 +229,9 @@ main.content {
 }
 
 .issue-line {
-  margin-bottom: var(--space-5);
+  margin-bottom: var(--space-3);
   color: var(--accent-deep);
-  font-size: 0.79rem;
+  font-size: 1.25rem;
   font-weight: 600;
   letter-spacing: 0.11em;
   text-transform: uppercase;
@@ -233,7 +247,7 @@ main.content {
 
 .home-section,
 .forms-section {
-  padding-bottom: var(--space-7);
+  padding-bottom: var(--space-3);
 }
 
 .home-section > h2,
@@ -255,7 +269,7 @@ main.content {
   margin-top: var(--space-4);
 }
 
-.quarto-grid-item {
+.quarto-listing-container-grid .g-col-1 {
   overflow: hidden;
   background: transparent;
   border: 0 !important;
@@ -263,15 +277,15 @@ main.content {
   box-shadow: none !important;
 }
 
-.quarto-grid-item .card-img-top {
+.quarto-listing-container-grid .g-col-1 .card-img-top {
   border-radius: 0;
 }
 
-.quarto-grid-item .card-body {
-  padding: var(--space-3) 0;
+.quarto-listing-container-grid .g-col-1 .card-body {
+  padding: var(--space-2);
 }
 
-.quarto-grid-item .card-title,
+.quarto-listing-container-grid .g-col-1 .card-title,
 .listing-title {
   font-family: var(--serif);
   font-size: clamp(1.35rem, 1.15rem + 0.7vw, 2rem);
@@ -298,14 +312,14 @@ main.content {
   border-radius: 0 !important;
 }
 
-#featured-posts .quarto-grid-item img,
-#recent-posts .thumbnail img {
+#listing-featured-posts .g-col-1 img,
+#listing-recent-posts .thumbnail img {
   width: 100%;
   object-fit: cover;
 }
 
-#featured-posts .quarto-grid-item:nth-child(3) .card,
-#featured-posts .quarto-grid-item:nth-child(4) .card {
+#listing-featured-posts .g-col-1:nth-child(3) .card,
+#listing-featured-posts .g-col-1:nth-child(4) .card {
   border-top: 1px solid var(--line) !important;
   padding-top: var(--space-4);
 }
@@ -370,7 +384,7 @@ main.content {
 
 .about-strip {
   width: 100%;
-  padding: var(--space-7) max(1rem, calc((100% - min(88rem, calc(100% - 2rem))) / 2));
+  padding: var(--space-3) max(1rem, calc((100% - min(88rem, calc(100% - 2rem))) / 2));
   background: var(--paper-deep);
 }
 
@@ -396,19 +410,41 @@ main.content {
   transform: translateX(-50%);
 }
 
-.portrait-placeholder {
-  display: grid;
-  min-height: 33rem;
-  place-items: center;
+.about-portrait {
+  align-self: start;
+}
+
+.about-portrait p,
+.about-portrait figure {
+  margin: 0;
+}
+
+.about-portrait-image {
+  display: block;
+  width: 100%;
+}
+
+.instagram-link {
+  display: inline-flex;
+  gap: 0.65rem;
+  align-items: center;
+  margin-top: var(--space-3);
+  padding: 0.7rem 0.9rem;
   color: var(--accent-deep);
-  background:
-    linear-gradient(115deg, transparent 40%, rgb(255 255 255 / 0.25) 40% 42%, transparent 42%),
-    var(--paper-deep);
   border: 1px solid var(--line);
-  font-family: var(--serif);
-  font-size: 1.8rem;
-  font-style: italic;
-  text-align: center;
+  font-size: 0.86rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-decoration: none;
+}
+
+.instagram-link:hover {
+  color: var(--white);
+  background: var(--accent-deep);
+}
+
+.instagram-link .bi {
+  font-size: 1.1rem;
 }
 
 .about-copy blockquote {
@@ -507,9 +543,15 @@ main.content {
   text-decoration: none;
 }
 
-.nav-footer {
+/* .nav-footer {
   min-height: 8rem;
   padding-top: var(--space-4);
+  border-top: 1px solid var(--line);
+} */
+
+.nav-footer {
+  min-height: 3rem;
+  padding-top: var(--space-2);
   border-top: 1px solid var(--line);
 }
 
@@ -543,7 +585,7 @@ main.content {
   }
 
   .journal-hero {
-    padding-top: 4.5rem;
+    padding: var(--space-5) 0;
   }
 
   .form-links,
@@ -576,11 +618,11 @@ main.content {
     margin-bottom: var(--space-3);
   }
 
-  #featured-posts .quarto-grid {
+  #listing-featured-posts .list.grid {
     grid-template-columns: 1fr !important;
   }
 
-  #featured-posts .quarto-grid-item:nth-child(2) .card {
+  #listing-featured-posts .g-col-1:nth-child(2) .card {
     border-top: 1px solid var(--line) !important;
     padding-top: var(--space-4);
   }

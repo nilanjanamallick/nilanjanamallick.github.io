@@ -1,0 +1,53 @@
+---
+title: "What Time Leaves Beneath the Skin"
+description: "A poem about the scars time conceals, the grief that remains, and the self that learns to carry it."
+date: 2026-07-25
+type: poetry
+categories: [time, grief, healing, resilience]
+image: beneath-the-skin.png
+image-alt: "A hand-drawn wandering line with stitched marks, rain strokes, a crescent moon, small stars, and a sprouting leaf on warm ivory paper."
+featured: true
+draft: false
+body-classes: entry-poetry
+---
+
+![](beneath-the-skin.png){.entry-art}
+
+::: {.poem}
+| Time doesn’t heal — it veils the scar,
+| And turns your gaze to things afar.
+| It whispers softly, “life moves on,”
+| Though pieces of your pain stay on.
+|
+| Deep within, you know it too —
+| The world won’t pause; it carries you.
+| No heart can bear, both night and day,
+| The weight of grief that will not fade.
+|
+| So you and Time make a gentle pact,
+| To find the strength your heart once lacked.
+| A soul, a passion, a tender light,
+| To guard your heart through endless night.
+|
+| And in return, with breath sincere,
+| You give your love, your hope, your tears.
+| You pour your flame, your grace, your name,
+| Into something new — and rise again.
+|
+| But when the rain begins to fall,
+| And darkness drapes its silent shawl,
+| When music hums in tender streams,
+| Close your eyes — you will hear your screams.
+|
+| Time cannot heal the scars you bear within,
+| They linger still — raw, just beneath the skin.
+| Unseen, they bleed in quiet grace confined,
+| A pain the world forgot, yet you still find.
+|
+| You suffer, you heal, you weep, you smile,
+| Through shifting storms and weary miles.
+| Time doesn’t mend, it masks the scar,
+| But you have you — and that’s enough by far.
+:::
+
+*— Nilanjana*
